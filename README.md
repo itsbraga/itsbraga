@@ -4,15 +4,10 @@
 # Anna Braga
 > Understanding before shipping.
 
-Student developer at École 42 Paris — systems & network track.
+Systems & security engineer, student at 42 Paris — Information Systems & Networks track, cybersecurity specialization in progress.
  
-Working at the low level in C and C++: Unix/POSIX internals, sockets, HTTP and ICMP from scratch, process and signal handling, containerized infrastructure. Currently moving toward offensive security and reverse engineering.
+I work close to the system in C and C++: Unix/POSIX programming, raw sockets, ICMP and HTTP implemented from scratch, process and signal handling. I also build containerized infrastructure with Docker. Next: offensive security and reverse engineering.
 
 ---
-
-### Contact
-
-- 📧 it.braga@pm.me
-- 💼 [linkedin.com/in/abraga](https://www.linkedin.com/in/abraga)
 
 Open to opportunities in France and abroad.
